@@ -21,7 +21,7 @@ const Header = () => {
         <nav className="flex items-center justify-between gap-4">
           <Link to="/" className="flex items-center space-x-2">
   <img src="/logo.png" alt="Logo" className="w-10 h-10 object-contain" />
-  <p className="text-2xl font-bold text-primary">
+  <p className="lg:text-2xl font-bold text-primary sm:text-xs">
     Srikanth Nursery & Lakshmi Associates
   </p>
 </Link>
