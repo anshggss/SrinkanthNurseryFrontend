@@ -141,9 +141,13 @@ const Contact = () => {
                   icon: '✉️',
                   title: 'Email',
                   value: (
-                    <a href={`mailto:${companyInfo.contact.email}`} className="underline hover:text-green-500">
+                    <div className='flex space-x-2'><a href={`mailto:${companyInfo.contact.email}`} className="underline hover:text-green-500">
                       {companyInfo.contact.email}
                     </a>
+                    <a href={`mailto:${companyInfo.contact.sparemail}`} className="underline hover:text-green-500">
+                      {companyInfo.contact.sparemail}
+                    </a>
+                    </div> 
                   ),
                   color: 'bg-blue-100 text-blue-600'
                 },
